@@ -1,0 +1,138 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 3.9%;
+    --primary: 0 0% 9%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 0 0% 96.1%;
+    --secondary-foreground: 0 0% 9%;
+    --muted: 0 0% 96.1%;
+    --muted-foreground: 0 0% 45.1%;
+    --accent: 0 0% 96.1%;
+    --accent-foreground: 0 0% 9%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 89.8%;
+    --input: 0 0% 89.8%;
+    --ring: 0 0% 3.9%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 0 0% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 0 0% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 0 0% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 0 0% 9%;
+    --secondary: 0 0% 14.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 0 0% 14.9%;
+    --muted-foreground: 0 0% 63.9%;
+    --accent: 0 0% 14.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 14.9%;
+    --input: 0 0% 14.9%;
+    --ring: 0 0% 83.1%;
+  }
+
+  .theme-ocean {
+    --background: 211 100% 97%;
+    --foreground: 215 39% 16%;
+    --card: 0 0% 100%;
+    --card-foreground: 215 39% 16%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 39% 16%;
+    --primary: 200 95% 46%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 208 67% 92%;
+    --secondary-foreground: 215 39% 16%;
+    --muted: 210 40% 93%;
+    --muted-foreground: 215 16% 38%;
+    --accent: 198 93% 60%;
+    --accent-foreground: 0 0% 100%;
+    --border: 214 48% 84%;
+    --input: 214 48% 84%;
+    --ring: 200 95% 46%;
+  }
+
+  .theme-forest {
+    --background: 142 45% 96%;
+    --foreground: 143 58% 14%;
+    --card: 0 0% 100%;
+    --card-foreground: 143 58% 14%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 143 58% 14%;
+    --primary: 142 72% 29%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 140 38% 90%;
+    --secondary-foreground: 143 58% 14%;
+    --muted: 138 33% 91%;
+    --muted-foreground: 142 18% 34%;
+    --accent: 145 63% 42%;
+    --accent-foreground: 0 0% 100%;
+    --border: 141 25% 81%;
+    --input: 141 25% 81%;
+    --ring: 145 63% 42%;
+  }
+
+  .theme-sunset {
+    --background: 24 100% 97%;
+    --foreground: 15 43% 18%;
+    --card: 0 0% 100%;
+    --card-foreground: 15 43% 18%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 15 43% 18%;
+    --primary: 14 86% 57%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 28 100% 92%;
+    --secondary-foreground: 15 43% 18%;
+    --muted: 31 100% 92%;
+    --muted-foreground: 22 28% 38%;
+    --accent: 42 95% 56%;
+    --accent-foreground: 24 66% 16%;
+    --border: 24 82% 83%;
+    --input: 24 82% 83%;
+    --ring: 14 86% 57%;
+  }
+
+  .theme-violet {
+    --background: 258 100% 98%;
+    --foreground: 264 42% 17%;
+    --card: 0 0% 100%;
+    --card-foreground: 264 42% 17%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 264 42% 17%;
+    --primary: 262 82% 58%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 260 68% 94%;
+    --secondary-foreground: 264 42% 17%;
+    --muted: 258 48% 93%;
+    --muted-foreground: 261 19% 38%;
+    --accent: 277 73% 62%;
+    --accent-foreground: 0 0% 100%;
+    --border: 257 46% 85%;
+    --input: 257 46% 85%;
+    --ring: 262 82% 58%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-primary selection:text-primary-foreground;
+  }
+}
